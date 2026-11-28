@@ -5,6 +5,12 @@ INSTRUCTIONS_PER_SECTOR = SECTOR_SIZE // INSTRUCTION_SIZE
 
 # Tabela de programas
 programas = {
+    "so": {
+        "arquivo": "so.txt",
+        "inicio": 0,
+        "fim": 7,
+        "tamanho": 1000
+    },
     "gcdbinario": {
         "arquivo": "gcdbinario.txt",
         "inicio": 11,
