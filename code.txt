@@ -3,7 +3,6 @@ int setorInicial[11];
 int tamanho[11];
 int setorFinal[11];
 int filaRR[11];
-int processoAtual;
 
 void iniciaTabela(void){
 	/*gcdbinario*/
@@ -46,7 +45,6 @@ void iniciaTabela(void){
 	setorInicial[10] = 21;
 	tamanho[10] = 204;
 	setorFinal[10] = 22;
-	processoAtual = 0;
 }
 
 
@@ -70,7 +68,6 @@ void executaProcesso(int p){
 	exibelcd(9);
 	input();
 	setPid(p);
-	/*carregaOffset(p);*/
 	executa(p);
 	cleanMem();
 }
@@ -92,6 +89,7 @@ void executaComPreempcao(int n){
 			
             numHalts = verificaHalt();
             if(haltsAtual < numHalts){
+				restoreRegs();
                 filaRR[i] = 0;
                 haltsAtual = haltsAtual + 1;
             }

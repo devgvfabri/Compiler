@@ -582,6 +582,99 @@ void genAssembly(Quadrupla *listaCodInt)
             snprintf(assembly, sizeof(char) * 256, "%d: verificaHalt $0, %s\n", num_lines, operand1);
             save_assembly(assembly);
         }
+        else if(strcmp(operand2, "restoreRegs") == 0)
+        {
+            num_lines++;
+
+            fprintf(codigoAssembly,
+                        "%d: addi %s, $0, %d\n",
+                        num_lines, "$t47", 64);
+
+            snprintf(assembly, sizeof(char) * 256,
+                        "%d: addi %s, $0, %d\n",
+                        num_lines, "$t47", 64);
+
+            save_assembly(assembly);
+            
+            num_lines++;
+
+            fprintf(codigoAssembly,
+                        "%d: mul %s, $t50, $t47\n",
+                        num_lines, "$t49");
+
+            snprintf(assembly, sizeof(char) * 256,
+                        "%d: mul %s, $t50, $t47\n",
+                        num_lines, "$t49");
+
+            save_assembly(assembly);
+
+            for(int i = 0; i < 64; i++){
+                if(i != 49 && i != 50 && i != 30 && i != 51 && i != 52 && i != 61 && i != 62){
+                    num_lines++;
+
+                    fprintf(codigoAssembly,
+                                "%d: sr %s, $0, %d\n",
+                                num_lines, "$t49", i);
+
+                    snprintf(assembly, sizeof(char) * 256,
+                                "%d: sr %s, $0, %d\n",
+                                num_lines, "$t49", i);
+
+                    save_assembly(assembly);
+                }
+                else if(i == 30 || i == 61 || i == 62){
+                    num_lines++;
+
+                    fprintf(codigoAssembly,
+                                "%d: addi %s, $0, %d\n",
+                                num_lines, "$t48", 255);
+
+                    snprintf(assembly, sizeof(char) * 256,
+                                "%d: addi %s, $0, %d\n",
+                                num_lines, "$t48", 255);
+
+                    save_assembly(assembly);
+
+                    num_lines++;
+
+                    fprintf(codigoAssembly,
+                                "%d: sr %s, %s, %d\n",
+                                num_lines, "$t49", "$t48", i);
+
+                    snprintf(assembly, sizeof(char) * 256,
+                                "%d: sr %s, %s, %d\n",
+                                num_lines, "$t49", "$t48", i);
+
+                    save_assembly(assembly);
+                }
+                else if(i == 51 || i == 52){
+                    num_lines++;
+
+                    fprintf(codigoAssembly,
+                                "%d: addi %s, $0, %d\n",
+                                num_lines, "$t48", 511);
+
+                    snprintf(assembly, sizeof(char) * 256,
+                                "%d: addi %s, $0, %d\n",
+                                num_lines, "$t48", 511);
+
+                    save_assembly(assembly);
+
+                    num_lines++;
+
+                    fprintf(codigoAssembly,
+                                "%d: sr %s, %s, %d\n",
+                                num_lines, "$t49", "$t48", i);
+
+                    snprintf(assembly, sizeof(char) * 256,
+                                "%d: sr %s, %s, %d\n",
+                                num_lines, "$t49", "$t48", i);
+
+                    save_assembly(assembly);
+                }
+
+            }
+        }
         else if(strcmp(operand2, "executa") == 0)
         {
             num_lines++;

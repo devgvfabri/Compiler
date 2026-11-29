@@ -13,8 +13,6 @@
   Type: 1
     Var Vet: filaRR
       Const: 11
-  Type: 1
-    Var: processoAtual
   Type: 0
     Fun: iniciaTabela
       Type: 0
@@ -138,9 +136,6 @@
         Vetor: setorFinal
           Const: 10
         Const: 22
-      Atribuicao
-        Id: processoAtual
-        Const: 0
   Type: 0
     Fun: carregaPrograma
       Type: 1
@@ -242,6 +237,7 @@
             Op: MEN = <
               Id: haltsAtual
               Id: numHalts
+            Chamada: restoreRegs
             Atribuicao
               Vetor: filaRR
                 Id: i

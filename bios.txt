@@ -1,0 +1,19 @@
+void main(void){
+    exibelcd(14);
+    int i; int x;
+    i = 15; x = 0;
+    exibelcd(15);
+    output(i);
+    x = input();
+    if(x == i){
+        exibelcd(16);
+        setSetorInicial(0);
+        setTam(1000);
+        setSetorFinal(9);
+        buscaPrograma();
+    }
+    else
+    {
+        exibelcd(17);
+    }
+}
