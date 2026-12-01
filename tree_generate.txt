@@ -183,6 +183,8 @@
       Chamada: input
       Chamada: setPid
         Id: p
+      Chamada: exibelcd
+        Const: 11
       Chamada: executa
         Id: p
       Chamada: cleanMem
@@ -331,6 +333,7 @@
               Id: n
             Chamada: exibelcd
               Const: 6
+            Chamada: input
             Chamada: executaComPreempcao
               Id: n
             Chamada: exibelcd

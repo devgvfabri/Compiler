@@ -68,6 +68,7 @@ void executaProcesso(int p){
 	exibelcd(9);
 	input();
 	setPid(p);
+	exibelcd(11);
 	executa(p);
 	cleanMem();
 }
@@ -127,6 +128,7 @@ void main(void)
 			}
 			setNprocess(n);
 			exibelcd(6);
+			input();
 			executaComPreempcao(n);
 			exibelcd(10);
 			input();

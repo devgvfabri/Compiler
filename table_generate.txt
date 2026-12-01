@@ -1,27 +1,27 @@
 Location   Variable Name Escopo Tipo ID Tipo Dado Line Numbers
 --------   ------------- ------ ------- --------- ------------
-4         filaRR         global  var       1             5   80   93  125 
+4         filaRR         global  var       1             5   81   94  126 
 3         setorFinal     global  var       1             4   11   15   19   23   27   31   35   39   43   47   55 
-118       main           global  funcao    0           106 
+118       main           global  funcao    0           107 
 37        setorAtual     carregaPrograma  var       1            52   53   56 
-35        iniciaTabela   global  funcao    0             7  109 
+35        iniciaTabela   global  funcao    0             7  110 
 1         setorInicial   global  var       1             2    9   13   17   21   25   29   33   37   41   45   53 
 39        setorFinalAtual carregaPrograma  var       1            52   55   58 
-92        i              main    var       1           108  110  111  113  114  120 
-62        i              executaComPreempcao  var       1            76   77   80   93   98   99  100 
+92        i              main    var       1           109  111  112  114  115  121 
+62        i              executaComPreempcao  var       1            77   78   81   94   99  100  101 
 54        i              executaProcesso  var       1            64   65 
-95        j              main    var       1           108  110  124  125  126  133 
-94        n              main    var       1           108  110  122  124  128  130 
-61        n              executaComPreempcao  param     1            75   79   99 
-93        p              main    var       1           108  116  117 
-60        executaProcesso global  funcao    0            63  117 
-53        p              executaProcesso  param     1            63   67   70   71 
+95        j              main    var       1           109  111  125  126  127  135 
+94        n              main    var       1           109  111  123  125  129  132 
+61        n              executaComPreempcao  param     1            76   80  100 
+93        p              main    var       1           109  117  118 
+60        executaProcesso global  funcao    0            63  118 
+53        p              executaProcesso  param     1            63   67   70   72 
 36        p              carregaPrograma  param     1            51   53   54   55 
-64        pAtual         executaComPreempcao  var       1            76   80   82   83   84   87 
-52        carregaPrograma global  funcao    0            51   67   83 
+64        pAtual         executaComPreempcao  var       1            77   81   83   84   85   88 
+52        carregaPrograma global  funcao    0            51   67   84 
 0         processos      global  var       1             1 
-63        numHalts       executaComPreempcao  var       1            76   77   79   90   91 
+63        numHalts       executaComPreempcao  var       1            77   78   80   91   92 
 38        tamanhoprogramAtual carregaPrograma  var       1            52   54   57 
 2         tamanho        global  var       1             3   10   14   18   22   26   30   34   38   42   46   54 
-65        haltsAtual     executaComPreempcao  var       1            76   77   91   94 
-91        executaComPreempcao global  funcao    0            75  130 
+65        haltsAtual     executaComPreempcao  var       1            77   78   92   95 
+91        executaComPreempcao global  funcao    0            76  132 
